@@ -1,0 +1,88 @@
+[
+  {
+    "province_code": "33",
+    "province_name": "JAWA TENGAH",
+    "cities": [
+      {
+        "city_code": "33.74",
+        "city_name": "KOTA SEMARANG",
+        "districts": [
+          {
+            "district_code": "33.74.18",
+            "district_name": "MIJEN",
+            "villages": [
+              { "adm4_code": "33.74.18.1001", "name": "Cangkiran" },
+              { "adm4_code": "33.74.18.1002", "name": "Bubakan" },
+              { "adm4_code": "33.74.18.1003", "name": "Karangmalang" },
+              { "adm4_code": "33.74.18.1009", "name": "Wonolopo" },
+              { "adm4_code": "33.74.18.1010", "name": "Wonoplumbon" }
+
+            ]
+          },
+          {
+            "district_code": "33.74.14",
+            "district_name": "NGALIYAN",
+            "villages": [
+              {
+                "adm4_code": "33.74.14.1008",
+                "name": "Mijen (Ngaliyan)"
+              },
+              {
+                "adm4_code": "33.74.14.1009",
+                "name": "Jatibarang (Ngaliyan)"
+              },
+              {
+                "adm4_code": "33.74.14.1010",
+                "name": "Kedungpane"
+              },
+              {
+                "adm4_code": "33.74.14.1011",
+                "name": "Cangkiran (Ngaliyan)"
+              },
+              {
+                "adm4_code": "33.74.14.1012",
+                "name": "Bubakan (Ngaliyan)"
+              },
+              {
+                "adm4_code": "33.74.14.1013",
+                "name": "Karangmalang (Ngaliyan)"
+              },
+              {
+                "adm4_code": "33.74.14.1014",
+                "name": "Ngadirgo"
+              },
+              {
+                "adm4_code": "33.74.14.1015",
+                "name": "Pesantren"
+              },
+              {
+                "adm4_code": "33.74.14.1016",
+                "name": "Polaman"
+              },
+              {
+                "adm4_code": "33.74.14.1017",
+                "name": "Purwosari"
+              },
+              {
+                "adm4_code": "33.74.14.1018",
+                "name": "Tambangan"
+              },
+              {
+                "adm4_code": "33.74.14.1019",
+                "name": "Wonolopo (Ngaliyan)"
+              },
+              {
+                "adm4_code": "33.74.14.1020",
+                "name": "Wonoplumbon (Ngaliyan)"
+              },
+              {
+                "adm4_code": "33.74.14.1021",
+                "name": "Jatisari"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
